@@ -380,7 +380,7 @@ export default {
   data() {
     return {
       getContactUrl:
-        'https://prod-84.westus.logic.azure.com:443/workflows/fffb38d3487346f9854967f76fea0b3a/triggers/manual/paths/invoke?api-version=2016-06-01&sp=%2Ftriggers%2Fmanual%2Frun&sv=1.0&sig=9_C2BY4zRoYpJVUQU-SnOuWdPnia3KAB6QxshjnDs_Y'
+        'https://93465df339364f8aba1cf16ff9c398.ff.environment.api.powerplatform.com:443/powerautomate/automations/direct/workflows/fffb38d3487346f9854967f76fea0b3a/triggers/manual/paths/invoke?api-version=1&sp=%2Ftriggers%2Fmanual%2Frun&sv=1.0&sig=0ec2HK6dsGRE3IyzNlZSDOAVxjfbBf5sFPbM3AABQb8'
     }
   },
   computed: {

@@ -19,7 +19,7 @@ export default {
   data() {
     return {
       getFieldUrl:
-        'https://prod-75.westus.logic.azure.com:443/workflows/2d39be7a1d6a4b54a310387382c8a64c/triggers/manual/paths/invoke?api-version=2016-06-01&sp=%2Ftriggers%2Fmanual%2Frun&sv=1.0&sig=j-Xexmv1h8o_esVC7k5CYRtIQbEOy2lov7Xj3V_cC24',
+        'https://93465df339364f8aba1cf16ff9c398.ff.environment.api.powerplatform.com:443/powerautomate/automations/direct/workflows/2d39be7a1d6a4b54a310387382c8a64c/triggers/manual/paths/invoke?api-version=1&sp=%2Ftriggers%2Fmanual%2Frun&sv=1.0&sig=se85FHmZCdtDrLMqlQ_jSqV1AUJipDoOiAL0eq4VI5s',
       field: {},
       hsFieldId: 'oscp_bootcamp_lead_strength'
     }

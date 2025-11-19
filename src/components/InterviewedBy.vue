@@ -19,7 +19,7 @@ export default {
   data() {
     return {
       getOwnersUrl:
-        'https://prod-112.westus.logic.azure.com:443/workflows/998c4fc067944642af3f6f08b2d929a9/triggers/manual/paths/invoke?api-version=2016-06-01&sp=%2Ftriggers%2Fmanual%2Frun&sv=1.0&sig=C4l24PNqhE1Zf5qR8wxySi6nq7SEINKMhEuAqfUPGgs'
+        'https://93465df339364f8aba1cf16ff9c398.ff.environment.api.powerplatform.com:443/powerautomate/automations/direct/workflows/998c4fc067944642af3f6f08b2d929a9/triggers/manual/paths/invoke?api-version=1&sp=%2Ftriggers%2Fmanual%2Frun&sv=1.0&sig=PGkSq7NJC1zeI1AGhKNsw8qskqBXp4AelCf5psasqIo'
     }
   },
   methods: {

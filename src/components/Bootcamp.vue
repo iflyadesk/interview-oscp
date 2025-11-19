@@ -31,7 +31,7 @@ export default {
   data() {
     return {
       getPropertyOptionsUrl:
-        'https://prod-44.westus.logic.azure.com:443/workflows/5363cf76113a45f5b764f64151903b42/triggers/manual/paths/invoke?api-version=2016-06-01&sp=%2Ftriggers%2Fmanual%2Frun&sv=1.0&sig=SPzGDRwxtzye9kRaTbCJoeQ_OqyAZ3y97AQEaIGRv4A'
+        'https://93465df339364f8aba1cf16ff9c398.ff.environment.api.powerplatform.com:443/powerautomate/automations/direct/workflows/5363cf76113a45f5b764f64151903b42/triggers/manual/paths/invoke?api-version=1&sp=%2Ftriggers%2Fmanual%2Frun&sv=1.0&sig=xvLy-x7WbTPIRURmoVZF8zQLYIpciYCLuRrl3EdJVuE'
     }
   },
   computed: {

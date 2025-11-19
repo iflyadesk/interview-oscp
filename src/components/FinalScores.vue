@@ -49,7 +49,7 @@ export default {
     return {
       isLoading: false,
       updateContactUrl:
-        'https://prod-28.westus.logic.azure.com:443/workflows/2397df4b234f4f7db6fdb57a74e01e34/triggers/manual/paths/invoke?api-version=2016-06-01&sp=%2Ftriggers%2Fmanual%2Frun&sv=1.0&sig=9sC6mT_cLRzv4FRzJ9mgOW8gSlOJu8zIocZQbPNB778'
+        'https://93465df339364f8aba1cf16ff9c398.ff.environment.api.powerplatform.com:443/powerautomate/automations/direct/workflows/2397df4b234f4f7db6fdb57a74e01e34/triggers/manual/paths/invoke?api-version=1&sp=%2Ftriggers%2Fmanual%2Frun&sv=1.0&sig=saGS0-lChGylwJclXJPJnFQCDvcI8MnLoY-5jDiSkZY'
     }
   },
   methods: {
